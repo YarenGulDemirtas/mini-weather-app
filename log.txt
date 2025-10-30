@@ -1,0 +1,4 @@
+Yaren Demirtas,sivas,31/10/2025,Güneşli, 25°C,2025-10-31T00:30:15.072896
+Yaren Demirtas,Malatya,31/10/2025,Bulutlu, 22°C,2025-10-31T00:41:25.266202
+Yaren Demirtas,Sivas Province,açık,5.06,31-10-2025 01:00:53
+Yaren Demirtas,Sivas Province,açık,5.06,31-10-2025 01:01:01
